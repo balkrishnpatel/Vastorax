@@ -76,7 +76,7 @@ export function Header() {
               </span> */}
               
               <Image
-                 src="/Vastorax_Logo_final _2.svg"
+                 src="/Mhlp_Logo_final _3.svg"
                  alt="Vastorax"
                  width={140} // Adjust width
                  height={60} // Adjust height
